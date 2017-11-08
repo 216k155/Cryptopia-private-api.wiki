@@ -1,0 +1,1 @@
+.NET Core Experimental API Wrapper for Cryptopia
